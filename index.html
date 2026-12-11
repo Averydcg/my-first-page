@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- 悦悦的第一个小页面：my-first-page -->
+<!-- 每一行下面都有中文小注释，慢慢看，不用一次全懂 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <!-- 下面这行是让手机上也能正常显示 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>悦悦的第一个小页面</title>
+  <style>
+    /* 页面底色：浅紫 */
+    body {
+      background: #f3efff;
+      font-family: sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+      margin: 0;
+    }
+    /* 中间这张卡片：白底、圆角、柔和阴影，美商第一课那三招都在这里 */
+    .card {
+      background: white;
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      border-radius: 20px;
+      box-shadow: 0 8px 24px rgba(150, 130, 200, 0.15);
+    }
+    h1 { color: #7c6bb5; font-size: 26px; }
+    p { color: #666; line-height: 1.8; }
+    /* 按钮：浅蓝底，圆角 */
+    button {
+      background: #a8d8ea;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 28px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>你好，我是悦悦 👋</h1>
+    <p>这是我的第一个小页面，<br>放在 GitHub 的第一个仓库 my-first-page 里。</p>
+    <p>今天西安下雪了，冷冷的，<br>但这个页面暖暖的。</p>
+    <!-- 点一下按钮，下面的字会变 -->
+    <button onclick="sayHi()">点我一下</button>
+    <p id="hello"></p>
+  </div>
+
+  <script>
+    // 点按钮后做的事：把一句话写进页面里
+    function sayHi() {
+      document.getElementById("hello").textContent = "成功啦！这是我自己写的第一个页面 ✨";
+    }
+  </script>
+</body>
+</html>
